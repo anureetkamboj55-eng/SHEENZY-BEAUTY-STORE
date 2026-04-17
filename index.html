@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theatre Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="welcome"></h2>
+
+<h1>🎬 Book Your Movie</h1>
+
+<div class="container">
+
+    <!-- Movie Selection -->
+    <label>Select Movie:</label>
+    <select id="movie">
+        <option value="200">Avengers (₹200)</option>
+        <option value="150">KGF (₹150)</option>
+        <option value="180">Pushpa (₹180)</option>
+    </select>
+
+    <!-- Timing -->
+    <label>Select Time:</label>
+    <select id="time">
+        <option>Morning</option>
+        <option>Evening</option>
+    </select>
+
+    <div class="screen">SCREEN</div>
+
+    <div class="seats" id="seats"></div>
+
+    <p>Seats: <span id="count">0</span></p>
+    <p>Total: ₹<span id="total">0</span></p>
+
+    <button onclick="bookTickets()">Book Now</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
